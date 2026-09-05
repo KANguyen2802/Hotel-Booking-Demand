@@ -48,7 +48,7 @@ Cùng shock +10% ADR Peak → RevPAR **−2,1%** (volume rơi nhanh hơn phần 
 
 Đọc business: Resort Peak cần **giữ mix / Direct / Groups**, không “test giá lên”. Kích cầu để mùa thấp — bắt đầu Offline (ε_ops ≈ −2,24) trước khi đụng Online.
 
-### Ensemble làm mềm cực trị
+### Ensemble giảm bớt mức cực đoan
 
 Tối ưu thuần ([`23`](23_dynamic_pricing_optimization_city_resort.md)) đề xuất City +21% — đẹp trên giấy, rủi ro hủy/walk trên sàn. Ensemble ([`24`](24_dynamic_pricing_ml_city_resort.md)) chốt **band floor · recommend · ceil (±15%)**; dual-objective ([`27`](27_validate_simulation_pricing_playbook.md)) hạ thêm ~7–8% so với p★ thuần revenue.
 

@@ -13,7 +13,7 @@
 
 ## Tóm tắt
 
-Báo cáo này xây lớp machine learning cho dynamic pricing theo property: dự báo ADR tháng tới và pricing stance ba lớp, rồi ensemble với ADR forecast cổ điển và $p^{\star}$ tối ưu. Trên panel stay theo tháng, mô hình HistGradientBoosting được huấn luyện với time-series cross-validation. Hiệu năng regressor ngoài fold yếu trên mẫu ngắn (MAPE từng fold từ 0,25 đến 0,88; $R^{2}$ âm), và accuracy của stance không ổn định (0,17–0,83 giữa các fold). Trên horizon 2017-09 → 2018-02, classifier gán mọi tháng là PROTECT, trong khi regressor thường nâng ADR Resort về vùng điều chỉnh mùa vụ. Ensemble lấy median của ADR forecast, ML ADR và $p^{\star}$ tạo recommendation BAR với guardrail ±15% và final action theo majority vote. Ensemble làm mềm cực trị của tối ưu thuần: City xen RAISE và HOLD; Resort HOLD tháng 9 rồi CUT các tháng sau — giữ narrative kích cầu mùa đông mà không áp máy mức RAISE $+21\%$ của City từ notebook 23.
+Báo cáo này xây lớp machine learning cho dynamic pricing theo property: dự báo ADR tháng tới và pricing stance ba lớp, rồi ensemble với ADR forecast cổ điển và $p^{\star}$ tối ưu. Trên panel stay theo tháng, mô hình HistGradientBoosting được huấn luyện với time-series cross-validation. Hiệu năng regressor ngoài fold yếu trên mẫu ngắn (MAPE từng fold từ 0,25 đến 0,88; $R^{2}$ âm), và accuracy của stance không ổn định (0,17–0,83 giữa các fold). Trên horizon 2017-09 → 2018-02, classifier gán mọi tháng là PROTECT, trong khi regressor thường nâng ADR Resort về vùng điều chỉnh mùa vụ. Ensemble lấy median của ADR forecast, ML ADR và $p^{\star}$ tạo recommendation BAR với guardrail ±15% và final action theo majority vote. Ensemble giảm bớt mức cực đoan của tối ưu thuần: City xen RAISE và HOLD; Resort HOLD tháng 9 rồi CUT các tháng sau — giữ narrative kích cầu mùa đông mà không áp máy mức RAISE $+21\%$ của City từ notebook 23.
 
 ---
 
@@ -108,7 +108,7 @@ Hạn chế gồm mẫu tháng ngắn, trạng thái lag đóng băng khi suy lu
 
 ## 5. Kết luận
 
-Trên panel tháng hiện có, mô hình HistGradientBoosting cho ADR và stance thống kê mong manh dưới time-series CV, nhưng đầu ra horizon hữu ích để làm mềm cực trị tối ưu khi median-ensemble với ADR forecast và $p^{\star}$. Kế hoạch recommend-only đã công bố RAISE hoặc HOLD BAR City quanh median forecast/ML và CUT BAR Resort từ tháng 10 đến tháng 2 trong band ±15%. Notebook 24 vì thế hoàn tất stack dynamic pricing City–Resort như bề mặt quyết định có quản trị, chứ không như “nhà vô địch dự báo” đứng một mình.
+Trên panel tháng hiện có, mô hình HistGradientBoosting cho ADR và stance thống kê mong manh dưới time-series CV, nhưng đầu ra horizon hữu ích để giảm bớt mức cực đoan của tối ưu khi median-ensemble với ADR forecast và $p^{\star}$. Kế hoạch recommend-only đã công bố RAISE hoặc HOLD BAR City quanh median forecast/ML và CUT BAR Resort từ tháng 10 đến tháng 2 trong band ±15%. Notebook 24 vì thế hoàn tất stack dynamic pricing City–Resort như bề mặt quyết định có quản trị, chứ không như “nhà vô địch dự báo” đứng một mình.
 
 ---
 

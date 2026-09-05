@@ -62,7 +62,7 @@ flowchart LR
 | **Elasticity ID** | 🟡 Prior | → | OLS dương → không causal; dùng RM prior[^2] |
 | **Optimization** | 🟢 Ready | → | $p^{\star}$ analytic ổn định theo $\varepsilon$[^3] |
 | **ML accuracy** | 🟡 Fragile | ↓ | CV MAPE ~0.50 · stance acc không ổn[^4] |
-| **Ensemble governance** | 🟢 Ready | ↑ | Median + majority vote làm mềm cực trị 23 |
+| **Ensemble governance** | 🟢 Ready | ↑ | Median + majority vote giảm bớt mức cực đoan của 23 |
 
 **Status key:** 🟢 On track · 🟡 At risk / caveat · 🔴 Blocked
 

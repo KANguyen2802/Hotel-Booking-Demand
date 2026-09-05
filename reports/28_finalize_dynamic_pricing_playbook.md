@@ -230,7 +230,7 @@ CSV: [`revpar_simulation_monthly.csv`](./figures/27_validate_simulation/tables/r
 | Kịch bản | City Δ% | Resort Δ% | Δ € / năm (ước) | Ghi chú |
 |----------|--------:|----------:|----------------:|---------|
 | **A · Conservative back-test** | +0,51% | +0,09% | **~€10k** | Chỉ Peak City RAISE +10% / Low Resort CUT −5% |
-| **B · Full p★ (ε prior)** | +3,21% | +0,23% | **~€59k** | Ensemble band 24 làm mềm cực trị +21% |
+| **B · Full p★ (ε prior)** | +3,21% | +0,23% | **~€59k** | Ensemble band 24 giảm bớt mức cực đoan +21% |
 | **C · B + Direct / buffer refill** | +3,2% + mix | +0,2% + mix | **~€70–85k** | Commission ~15% trên ~2–3% RN chuyển OTA→Direct (ước RM) |
 
 | Breakdown năm hóa (€ nghìn) | City | Resort | Portfolio |

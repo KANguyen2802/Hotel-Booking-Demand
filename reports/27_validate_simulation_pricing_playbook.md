@@ -196,7 +196,7 @@ Trên toàn panel, với $\alpha=0{,}7$:
 
 *Hình 8–9. Đường R / risk / score và dịch chuyển Pareto rev-only → dual.*
 
-**Ý nghĩa cho playbook:** Ensemble BAR (24) đã làm mềm cực trị RAISE +21% của 23; dual-objective củng cố rằng **không chốt trần revenue-only** khi Peak + inventory protection (26 dùng v2.1 @ 0,28). Khuyến nghị band: floor–recommend–ceil của 24, ưu tiên cạnh dưới khi walk risk / OTA High tier cao.
+**Ý nghĩa cho playbook:** Ensemble BAR (24) đã giảm bớt mức cực đoan của RAISE +21% từ 23; dual-objective củng cố rằng **không chốt trần revenue-only** khi Peak + inventory protection (26 dùng v2.1 @ 0,28). Khuyến nghị band: floor–recommend–ceil của 24, ưu tiên cạnh dưới khi walk risk / OTA High tier cao.
 
 CSV: [`optimal_dual_monthly.csv`](./figures/27_validate_simulation/tables/optimal_dual_monthly.csv) · [`optimal_dual_alpha_sensitivity.csv`](./figures/27_validate_simulation/tables/optimal_dual_alpha_sensitivity.csv)
 

@@ -134,7 +134,7 @@ Lệch pha: **Sep** gần đồng thuận PROTECT; **Oct** City còn NEUTRAL, Re
 | [`24`](24_dynamic_pricing_ml_city_resort.md) | ML + median ensemble BAR |
 | [`25`](25_key_findings_dynamic_pricing_pipeline_city_resort.md) | Gộp 20→24 |
 
-**Kết quả:** OLS lịch sử **bias dương** → không dùng làm ε vận hành. Prior: City **−0,70** · Resort **−1,10**. p\* thuần: City **RAISE ~+21%** (ΔRevPAR **+3,21%**) · Resort **CUT ~−4,5%** (**+0,23%**). ML CV yếu — chỉ làm mềm cực trị. Ensemble: band **floor–recommend–ceil ±15%**; City RAISE/HOLD ôn hòa; Resort HOLD tháng 9 rồi **CUT từ Oct**. Resort Offline ε_ops rất co giãn (~−2,24); Groups **inelastic** → không dump giá.
+**Kết quả:** OLS lịch sử **bias dương** → không dùng làm ε vận hành. Prior: City **−0,70** · Resort **−1,10**. p\* thuần: City **RAISE ~+21%** (ΔRevPAR **+3,21%**) · Resort **CUT ~−4,5%** (**+0,23%**). ML CV yếu — chỉ giảm bớt mức cực đoan. Ensemble: band **floor–recommend–ceil ±15%**; City RAISE/HOLD ôn hòa; Resort HOLD tháng 9 rồi **CUT từ Oct**. Resort Offline ε_ops rất co giãn (~−2,24); Groups **inelastic** → không dump giá.
 
 ---
 

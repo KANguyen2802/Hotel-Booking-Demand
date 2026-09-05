@@ -31,7 +31,7 @@ Hủy & scoring (11–16)
 | Tách City / Resort sớm | Tránh “một ε / một RAISE” sai cho cả portfolio |
 | Không tin OLS ε dương | Tránh khuyến nghị ngược chiều co giãn |
 | Validate trước đóng playbook (27) | Back-test go/no-go tạo uy tín stakeholder |
-| Ensemble + dual làm mềm cực trị | Biến insight +21% thành band vận hành |
+| Ensemble + dual giảm bớt mức cực đoan | Biến insight +21% thành band vận hành |
 | Nối giá với hủy/buffer | Pricing không đứng riêng — Direct refill có nghĩa |
 
 ### 2.2 Điều sẽ làm khác
@@ -133,7 +133,7 @@ Giữ bộ “source of truth” sau dự án:
 | Playbook + Guide | [`28`](28_finalize_dynamic_pricing_playbook.md) · [`34`](34_implementation_guide.md) |
 | Validation | [`27`](27_validate_simulation_pricing_playbook.md) |
 
-> *Chúng ta học được rằng dynamic pricing chỉ “đúng” khi tách property, làm mềm cực trị model, và gắn giá với hủy + kênh Direct — rồi mới nói đến ROI.*
+> *Chúng ta học được rằng dynamic pricing chỉ “đúng” khi tách property, giảm bớt mức cực đoan của model, và gắn giá với hủy + kênh Direct — rồi mới nói đến ROI.*
 
 ---
 
